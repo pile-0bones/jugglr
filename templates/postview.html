@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="/clownstatic/styles.css" />
+    </head>
+
+    <body>
+        <h1>JUGGLR POST</h1>
+        <h2 id="welcome"></h2>
+        <nav>
+            <button><a href="/jugglr/home">Feed</a></button>
+            <button id="buttonProfile"></button>
+            <div>
+                <button><a href="/clogout">Log out</a></button>
+            </div>
+        </nav>
+
+        <div id="divResults"></div>
+
+        <div id="postuploader">
+            <label for="drafttitle">Title:</label>
+            <input type="text" id="drafttitle" name="drafttitle">
+            <label for="blogtext">Type anything:</label>
+            <input type="text" id="drafttext" name="drafttext">
+            <label for="draftfile">Add Image:</label>
+            <input type="file" id="draftfile" name="file">
+            <button onclick="uploadhonk('{{ give }}');">Reply</button>
+        </div>
+
+        <script src="/clownstatic/script.js"></script>
+
+        <script>homesetup();</script>
+        <script>openreplies('{{ give }}');</script>
+    </body>
+</html>

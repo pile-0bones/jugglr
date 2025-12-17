@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="/clownstatic/styles.css" />
+    </head>
+
+    <body>
+        <h1>JUGGLR</h1>
+        <nav>
+            <button><a href="/jugglr/home">Feed</a></button>
+            <button id="buttonProfile"></button>
+            <div>
+                <button><a href="/clogout">Log out</a></button>
+            </div>
+        </nav>
+
+        <div id="profilecontainer">
+            <div id="profileusername">{{ give['displayname'] }}</div>
+            <div id="profilepfp"><img src="https://s3.amazonaws.com/tc76121n/{{ give['pfp'] }}"></div>
+            <div id="profilebio">{{ give['bio'] }}</div>
+            <div id="editprofilebtncontainer"></div>
+            <div id="profileeditor" style="display: none;">
+                <div>
+                    <label for="pfe-bio">Edit Bio:</label>
+                    <input type="text" id="pfe-bio" name="pfe-bio">
+                </div>
+                <div>
+                    <label for="pfe-pfp">Change Profile Picture:</label>
+                    <input type="file" id="pfe-pfp" name="pfe-pfp">
+                </div>
+                <button id="btnupdateprofile" onclick="updateprofile('{{ give['username'] }}');">Upload</button>
+            </div>
+        </div>
+        <div id="divResults"></div>
+
+        <script src="/clownstatic/script.js"></script>
+
+        <script>homesetup();</script>
+        <script>profilesetup();</script>
+        <script>listuserhonks("{{ give['displayname'] }}");</script>
+
+    </body>
+</html>

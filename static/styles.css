@@ -1,0 +1,237 @@
+body {
+  background: linear-gradient(135deg, #ff00ff, #ffff00, #00ffff);
+  background-size: 600% 600%;
+  animation: clownbg 10s ease infinite;
+  font-family: "Comic Sans MS", "Papyrus", cursive;
+  color: #111;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+@keyframes clownbg {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+h1 {
+  font-size: 4em;
+  color: #ff0000;
+  text-shadow: 3px 3px #000, 0 0 10px yellow;
+  margin-top: 50px;
+}
+
+h2 {
+  color: #00f;
+  text-shadow: 2px 2px #ff0;
+}
+
+a {
+  color: #000;
+  text-decoration: none;
+  background: linear-gradient(90deg, #ff00ff, #00ffff);
+  padding: 3px 8px;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+a:hover {
+  transform: rotate(-3deg) scale(1.2);
+  box-shadow: 0 0 10px #fff;
+}
+
+button {
+  background: radial-gradient(circle, #ff0000, #990000);
+  color: yellow;
+  border: 3px solid #ff0;
+  border-radius: 10px;
+  font-weight: bold;
+  padding: 8px 16px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 15px #ff0;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="file"] {
+  background-color: #fff8dc;
+  border: 3px dashed #ff00ff;
+  border-radius: 6px;
+  padding: 8px;
+  margin: 4px;
+  width: 70%;
+  font-family: "Courier New", monospace;
+}
+
+input:focus {
+  outline: none;
+  background-color: #ffffcc;
+  box-shadow: 0 0 10px #ff00ff;
+}
+
+nav {
+  background: repeating-linear-gradient(45deg, #ff0000, #ff0000 10px, #ffffff 10px, #ffffff 20px);
+  padding: 10px;
+  border-top: 4px solid #000;
+  border-bottom: 4px solid #000;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+nav button {
+  margin: 0 10px;
+}
+
+/* Clown post cards */
+.post_container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+  margin: 30px auto;
+  width: 75%;
+}
+
+.honk {
+  background: linear-gradient(120deg, #ffcc00, #ff66cc);
+  border: 5px double #000;
+  border-radius: 20px;
+  padding: 20px;
+  width: 80%;
+  box-shadow: 6px 6px 0 #000;
+  animation: wiggle 3s infinite ease-in-out;
+}
+
+@keyframes wiggle {
+  0%, 100% { transform: rotate(1deg); }
+  50% { transform: rotate(-1deg); }
+}
+
+.honkop {
+  display: inline-block;
+  font-weight: bold;
+  color: #0000ff;
+  background: yellow;
+  border: 2px dotted #ff00ff;
+  padding: 3px 6px;
+  border-radius: 4px;
+}
+
+.honktitle {
+  font-size: 1.5em;
+  font-weight: bold;
+  color: #ff0000;
+  text-shadow: 1px 1px #fff;
+}
+
+.honktext {
+  margin: 10px 0;
+  font-size: 1.1em;
+  color: #222;
+}
+
+.honkimage {
+  display: block;
+  margin: 10px auto;
+  border: 4px solid #000;
+  border-radius: 15px;
+  max-width: 50%;
+  box-shadow: 0 0 15px #ff00ff;
+}
+
+.honkdate {
+  font-size: 0.9em;
+  color: #333;
+}
+
+.honkreply {
+  display: inline-block;
+  margin-top: 10px;
+  background: #00ff00;
+  border: 2px solid #000;
+  padding: 5px 8px;
+  border-radius: 6px;
+  color: #000;
+  font-weight: bold;
+}
+
+.honkid {
+    display: none;
+}
+
+/* Profile section */
+#profilecontainer {
+  background: linear-gradient(to right, #ff33cc, #33ccff);
+  border: 4px ridge #000;
+  border-radius: 20px;
+  padding: 20px;
+  width: 60%;
+  margin: 30px auto;
+  color: #000;
+}
+
+#profileusername {
+  font-size: 2em;
+  font-weight: bolder;
+  text-shadow: 2px 2px #fff;
+}
+
+/*#profilepfp {*/
+/*    background: white;*/
+/*}*/
+
+#profilepfp img {
+  border: 5px solid #000;
+  border-radius: 50%;
+  width: 150px;
+  height: 150px;
+}
+
+#postuploader {
+  background: #fff;
+  border: 5px dotted red;
+  padding: 20px;
+  width: 60%;
+  margin: 20px auto;
+  border-radius: 12px;
+  box-shadow: 0 0 10px #000;
+}
+
+#postuploader h2 {
+    margin-top: 0;
+    margin-bottom: 4px;
+}
+
+#firstlogin {
+  display: inline-block;
+  font-size: 1.5em;
+  margin-top: 40px;
+  padding: 10px 20px;
+  background: #ff00ff;
+  color: #fff;
+  border-radius: 15px;
+  border: 3px solid #000;
+  text-shadow: 2px 2px #000;
+}
+
+#firstlogin:hover {
+    background: #00ffcc;
+    transform: scale(1.1);
+}
+
+#editprofilebtn {
+    background: radial-gradient(circle, #1d2b77, #47549d);
+    color: #feb0ff;
+    border: 3px solid #feb0ff;
+}
+
+#profileeditor {
+    display: none;
+}

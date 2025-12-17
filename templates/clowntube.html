@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="/clownstatic/styles.css" />
+    </head>
+
+    <body>
+        <h1>JUGGLR HOME WOOOOOO</h1>
+        <h2 id="welcome"></h2>
+        <nav>
+            <button><a href="/jugglr/home">Feed</a></button>
+            <button id="buttonProfile"></button>
+            <div>
+                <button><a href="/clogout">Log out</a></button>
+            </div>
+        </nav>
+
+        <div id="postuploader">
+            <h2>Upload a honk!!!</h2>
+            <div>
+                <label for="drafttitle">Title:</label>
+                <input type="text" id="drafttitle" name="drafttitle">
+            </div>
+            <div>
+                <label for="blogtext">Type anything:</label>
+                <input type="text" id="drafttext" name="drafttext">
+            </div>
+            <div>
+                <label for="draftfile">Add Image:</label>
+                <input type="file" id="draftfile" name="file">
+            </div>
+            <button onclick="uploadhonk('root');">Upload</button>
+        </div>
+        <div id="divResults"></div>
+
+        <script src="/clownstatic/script.js"></script>
+
+        <script>homesetup();</script>
+        <script>listhonks();</script>
+    </body>
+</html>
